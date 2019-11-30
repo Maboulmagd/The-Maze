@@ -1,0 +1,112 @@
+
+****************************************
+**      Framework: 3.15               **
+**   C++ Compiler: 192328107          **
+**    Windows SDK: 10.0.18362.0       **
+**   Mem Tracking: --> DISABLED <--   **
+**           Mode: x64 Release        **
+****************************************
+
+Maze: start(Maze2kx2k.data) ------------
+
+ Maze: STMazeSolverBFS
+    checkSolution(14619 elements): passed
+
+ Maze: STMazeSolverDFS
+    checkSolution(14619 elements): passed
+
+ Maze: MTStudentSolver
+    checkSolution(14619 elements): passed
+
+Results (Maze2kx2k.data):
+
+   BFS      : 0.145760 s
+   DFS      : 0.048255 s
+   Student  : 0.034059 s
+
+Maze: end() --------------
+
+
+****************************************
+**      Framework: 3.15               **
+**   C++ Compiler: 192328107          **
+**    Windows SDK: 10.0.18362.0       **
+**   Mem Tracking: --> DISABLED <--   **
+**           Mode: x64 Release        **
+****************************************
+
+Maze: start(Maze5kx5k.data) ------------
+
+ Maze: STMazeSolverBFS
+    checkSolution(43921 elements): passed
+
+ Maze: STMazeSolverDFS
+    checkSolution(43921 elements): passed
+
+ Maze: MTStudentSolver
+    checkSolution(43921 elements): passed
+
+Results (Maze5kx5k.data):
+
+   BFS      : 0.532152 s
+   DFS      : 0.348226 s
+   Student  : 0.447826 s
+
+Maze: end() --------------
+
+
+****************************************
+**      Framework: 3.15               **
+**   C++ Compiler: 192328107          **
+**    Windows SDK: 10.0.18362.0       **
+**   Mem Tracking: --> DISABLED <--   **
+**           Mode: x64 Release        **
+****************************************
+
+Maze: start(Maze10kx10k.data) ------------
+
+ Maze: STMazeSolverBFS
+    checkSolution(80349 elements): passed
+
+ Maze: STMazeSolverDFS
+    checkSolution(80349 elements): passed
+
+ Maze: MTStudentSolver
+    checkSolution(80349 elements): passed
+
+Results (Maze10kx10k.data):
+
+   BFS      : 3.695964 s
+   DFS      : 0.990247 s
+   Student  : 0.538463 s
+
+Maze: end() --------------
+
+
+****************************************
+**      Framework: 3.15               **
+**   C++ Compiler: 192328107          **
+**    Windows SDK: 10.0.18362.0       **
+**   Mem Tracking: --> DISABLED <--   **
+**           Mode: x64 Release        **
+****************************************
+
+Maze: start(Maze15kx15k.data) ------------
+
+ Maze: STMazeSolverBFS
+    checkSolution(141013 elements): passed
+
+ Maze: STMazeSolverDFS
+    checkSolution(141013 elements): passed
+
+ Maze: MTStudentSolver
+    checkSolution(141013 elements): passed
+
+Results (Maze15kx15k.data):
+
+   BFS      : 5.682085 s
+   DFS      : 5.294709 s
+   Student  : 3.413968 s
+
+Maze: end() --------------
+
